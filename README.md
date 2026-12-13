@@ -1,445 +1,196 @@
 <div align="center">
 
-# 🩸 XAI-Driven Clinical Decision Support System
+![XAI-Driven Anemia Research Banner](assets/portfolio/banner.svg)
+
+# XAI-Driven Clinical Decision Support System
 
 ### Interpretable Anemia Classification Using Raw Hematological Parameters
 
-**Research-Oriented Explainable AI + Interactive Clinical Decision Support Software**
+**Research in explainable machine learning · Interactive hematology software prototype**
 
-[![Research](https://img.shields.io/badge/Research-Explainable%20AI-blue?style=for-the-badge)](#)
-[![XAI](https://img.shields.io/badge/XAI-SHAP-red?style=for-the-badge)](#)
-[![Random Forest](https://img.shields.io/badge/Random%20Forest-98.98%25-success?style=for-the-badge)](#)
-[![Healthcare AI](https://img.shields.io/badge/Domain-Healthcare%20AI-purple?style=for-the-badge)](#)
+![Research](https://img.shields.io/badge/Research-Explainable_AI-2563eb?style=flat-square)
+![Data](https://img.shields.io/badge/Dataset-1%2C004_records-0f766e?style=flat-square)
+![Study](https://img.shields.io/badge/Study_RF_accuracy-98.98%25-16a34a?style=flat-square)
+![Application](https://img.shields.io/badge/Application-React_%2B_TypeScript-3178c6?style=flat-square)
 
-### 🏆 1st Runner-Up — Research Poster Presentation
-**5th National Data Science Summit 2026 — Daffodil International University**
+**1st Runner-Up — Research Poster Presentation · 5th National Data Science Summit 2026**
+
+[**Explore Web Demo**](https://bilayet5821.github.io/XAI-Driven-Anemia-Detection-Clinical-Decision-Support-System/) · [**Research Poster**](assets/XAI-Anemia-Research-Poster-DIU-2026.pdf) · [**Source Code**](https://github.com/bilayet5821/XAI-Driven-Anemia-Detection-Clinical-Decision-Support-System)
 
 </div>
 
----
+> [!IMPORTANT]
+> **Research and educational demonstration only. Not a diagnostic medical device.** The reported Random Forest accuracy belongs to the research experiment; the `server.ts` web API uses a separately implemented **rule-based Random Forest emulator**, not the trained Random Forest or genuine computed SHAP values. The deployed GitHub Pages frontend is static, so its server-dependent prediction request requires a separately running compatible API. Do not enter real patient data or use prototype outputs for clinical decisions.
 
-## 📸 Research & Software Preview
+## Project at a glance
 
-### XAI-Driven Anemia Clinical Decision Support Dashboard
+This project explores how hematological measurements and interpretable machine-learning methods can support **anemia classification research**. It has two related, but distinct, components:
 
-The interactive web application provides an intuitive interface for anemia
-prediction, confidence visualization, model-performance exploration, and
-SHAP-based explainability.
+| Component | Purpose | Evidence / implementation |
+|---|---|---|
+| **Research study** | Compare supervised ML models on hematological data and interpret predictions with SHAP | Reported 1,004-record dataset, model comparisons, research poster |
+| **Interactive web prototype** | Demonstrate parameter entry, prediction workflow, explanation visualization and responsive UI | React/TypeScript frontend, Express `/api/predict` demo endpoint |
 
-![XAI-Driven Anemia Clinical Decision Support Dashboard](assets/anemia-cdss-dashboard.png)
+**Research question:** How can hematological features and explainable modeling make automated anemia-screening experiments easier to interpret, rather than reporting only a class label?
 
-### 🌐 Live Application
+### Reported study highlights
 
-🔗 **[Launch the XAI-Driven Anemia Detection System](https://bilayet5821.github.io/XAI-Driven-Anemia-Detection-Clinical-Decision-Support-System/)**
-
-📄 **[View Research Poster](assets/XAI-Anemia-Research-Poster-DIU-2026.pdf)**
-
-> **Research Disclaimer:** This system is developed for research and educational purposes. It is not intended to replace professional medical diagnosis or clinical judgment.
-
----
-
-## 🏆 Achievement
-
-This research project achieved:
-
-### 🥈 1st Runner-Up — Research Poster Presentation
-
-at the **5th National Data Science Summit 2026**, organized at  
-**Daffodil International University (DIU), Bangladesh**.
-
-📄 **[View Research Poster](assets/XAI-Anemia-Research-Poster-DIU-2026.pdf)**
-
----
-
-## 🎯 Research Motivation
-
-Anemia is a major global health problem associated with low hemoglobin levels or insufficient red blood cells.
-
-Machine-learning models can assist in automated anemia screening, but high predictive performance alone is not sufficient for trustworthy clinical decision support.
-
-Many predictive systems operate as **black-box models**, making it difficult to understand which hematological parameters influenced a particular prediction.
-
-This research addresses that challenge by integrating:
-
-- Machine Learning
-- Explainable Artificial Intelligence (XAI)
-- Hematological Feature Engineering
-- SHAP-based Interpretation
-- Clinical Decision Support
-- Interactive Software Visualization
-
-The objective is to move from:
-
-> **Prediction → Explanation → Interpretable Decision Support**
-
----
-
-## 🔬 Research Objectives
-
-The primary objectives of this research are:
-
-1. Develop an AI-based anemia classification framework using hematological parameters.
-2. Build and evaluate multiple machine-learning models for anemia prediction.
-3. Investigate feature engineering for improving hematological representation.
-4. Integrate **SHAP-based explainability** for transparent prediction analysis.
-5. Develop an interactive clinical decision-support prototype for real-time anemia screening.
-
----
-
-## ✨ Key Research Contributions
-
-- Developed an AI-based framework for anemia classification from hematological parameters.
-- Evaluated multiple machine-learning algorithms for predictive performance.
-- Achieved a reported **98.98% accuracy using Random Forest**.
-- Introduced an **Hb–MCV Ratio** as an engineered feature.
-- Integrated **SHAP explainability** for feature-level interpretation.
-- Developed an interactive clinical decision-support prototype.
-- Combined predictive performance with interpretable AI for healthcare-oriented decision support.
-
----
-
-## 🏥 Dataset
-
-The study uses a hematological dataset collected from **Medical Centre Hospital, Chattogram, Bangladesh**.
-
-| Property | Details |
+| Metric | Documented result |
 |---|---|
-| Records | 1,004 patients |
-| Input Features | 9 hematological parameters |
-| Classes | Anemia / Normal |
-| Classification Type | Binary Classification |
-| Domain | Hematology / Healthcare AI |
+| Dataset | 1,004 records; 9 hematological parameters (as reported in the research README) |
+| Task | Binary classification: Anemia / Normal |
+| Best reported model | Random Forest |
+| Best reported accuracy | **98.98%** (research experiment only) |
+| Explainability approach | SHAP feature-contribution analysis in the research study |
+| Recognition | **1st Runner-Up**, Research Poster, 5th National Data Science Summit 2026, DIU |
 
-### Dataset Reference
+**Evaluation caveat:** The repository does not currently expose the original trained-model artifact, reproducible training notebook, splits, or model-evaluation scripts supporting the 98.98% result. This number should not be interpreted as validated performance of the web API or as clinical accuracy.
 
-**Raw Hematological Dataset for Anemia Analysis and Classification**  
-Mendeley Data, Version 1, 2026.
+## Application preview
 
-> Dataset usage and redistribution should follow the terms of the original dataset source.
+![Existing interactive anemia dashboard screenshot](assets/anemia-cdss-dashboard.png)
 
----
+The web interface includes hematological input fields, sample profiles, a model-information view, results display and a feature-contribution chart. These are demonstration UI capabilities, not proof that the reported research model runs in the web application.
 
-## 🔬 Research Methodology
+[Web frontend](https://bilayet5821.github.io/XAI-Driven-Anemia-Detection-Clinical-Decision-Support-System/) · [View poster](assets/XAI-Anemia-Research-Poster-DIU-2026.pdf)
 
-```text
-Raw Hematological Data
-          │
-          ▼
-    Data Processing
-          │
-          ▼
-   Feature Engineering
-     (Hb–MCV Ratio)
-          │
-          ▼
-Machine Learning Models
-          │
-          ▼
- Model Evaluation & Comparison
-          │
-          ▼
-     Random Forest
-          │
-          ▼
-    Anemia Prediction
-          │
-          ▼
-   SHAP Explainability
-          │
-          ▼
-Interpretable Decision Support
-          │
-          ▼
- Interactive Software Interface
+## Engineering features
+
+- **Full-stack prototype:** React 19 + TypeScript + Vite frontend with a Node.js/Express demonstration API.
+- **Validated data entry:** fields for gender, age, Hb, RBC, HCT, MCV, MCH and MCHC, with frontend and API validation.
+- **Interactive workflow:** sample cases, loading and error states, prediction result rendering, risk labels and contribution charts.
+- **Interpretability-inspired UI:** visualizes values returned as `shapValues` by the emulator. Those values are hand-written heuristic contributions, **not** outputs from the SHAP library or trained model.
+- **Research communication:** research poster and model-comparison results are linked separately from the running prototype.
+
+## Research approach
+
+```mermaid
+flowchart TD
+    A[Hematological data] --> B[Data preparation]
+    B --> C[Feature engineering including Hb-MCV ratio]
+    C --> D[Supervised ML comparison]
+    D --> E[Reported Random Forest result]
+    E --> F[SHAP analysis in research study]
+    F --> G[Research poster and findings]
 ```
 
----
+The research README reports the following model-comparison accuracies. They are transcribed from the study documentation, **not rerun or independently verified here**.
 
-## ⚙️ Machine Learning Experiments
-
-Multiple machine-learning models were evaluated during the research.
-
-| Model | Reported Accuracy |
+| Research model | Reported accuracy |
 |---|---:|
 | Logistic Regression | 97.50% |
 | Gradient Boosting | 98.80% |
 | XGBoost | 97.50% |
 | **Random Forest** | **98.98%** |
 
-Among the evaluated models, **Random Forest achieved the highest reported accuracy of 98.98%**.
+### Dataset and interpretability
 
----
+The research README describes **1,004 patient records** from **Medical Centre Hospital, Chattogram, Bangladesh**, cited as *Raw Hematological Dataset for Anemia Analysis and Classification*, Mendeley Data, Version 1 (2026). Reuse and redistribution remain subject to the dataset publisher's terms.
 
-## 🧠 Explainable Artificial Intelligence
+The research work documents a proposed engineered **Hb–MCV ratio**, SHAP-based feature contributions, global importance and patient-level interpretations. The research poster provides a concise presentation of the experiments and results; full original model training artifacts are not included in this web repository.
 
-Predictive accuracy alone does not explain why a model makes a particular decision.
+## Software architecture: what actually runs
 
-To improve transparency, this research integrates **SHAP (SHapley Additive exPlanations)**.
-
-SHAP analysis enables:
-
-- Global feature-importance analysis
-- Patient-level prediction interpretation
-- Feature contribution analysis
-- SHAP waterfall explanations
-- Identification of influential hematological parameters
-- More transparent interpretation of model decisions
-
-Instead of providing only:
-
-```text
-Prediction: Anemia
+```mermaid
+flowchart LR
+    User[Browser] --> UI[React / TypeScript UI]
+    UI -->|POST /api/predict| API[Node.js / Express]
+    API --> Rules[Heuristic rule-based emulator]
+    Rules --> JSON[Label, score, risk and contribution values]
+    JSON --> UI
 ```
 
-the framework aims to provide:
+`server.ts` calculates a rule-based score from clinical-input thresholds and manually assigned feature contributions. The returned `confidence` and `shapValues` are **demonstration constructs**; they are not calibrated model probabilities or genuine SHAP attributions. This design does not establish patient-specific medical validity.
 
-```text
-Prediction
-    +
-Confidence
-    +
-Feature Contributions
-    +
-Explainable Interpretation
-```
+**Hosting note:** GitHub Pages serves static files, not an Express server. As currently implemented, the frontend requests `/api/predict` on the same origin. Consequently the public Pages site may display the interface but prediction requires hosting and connecting the API appropriately. A fully integrated production inference deployment is **not claimed**.
 
----
+## Technology stack
 
-## 💻 Software Development
+| Layer | Technologies | Use |
+|---|---|---|
+| UI | React, TypeScript, Vite, CSS, Tailwind plugin, Lucide | Form controls, layout, result visualizations |
+| Prototype API | Node.js, Express, TypeScript | Input validation, emulated predictions and JSON responses |
+| Build tooling | npm, tsx, esbuild | Local development and bundled server output |
+| Research methods (reported) | Random Forest, Logistic Regression, Gradient Boosting, XGBoost, SHAP | Separate hematology classification study |
 
-In addition to the machine-learning research, the project includes an interactive software prototype that demonstrates how the proposed XAI framework can be presented as a usable decision-support system.
+## Running locally
 
-### Software Features
-
-- Interactive hematological parameter input
-- Real-time prediction interface
-- Anemia / Normal classification
-- Prediction confidence visualization
-- SHAP contribution visualization
-- Patient-level explainability
-- Interactive clinical dashboard
-- Responsive user interface
-
-The software layer connects the research methodology with an accessible interface for demonstrating interpretable AI-assisted screening.
-
----
-
-## 🛠️ Repository Technology Stack
-
-The current software implementation uses a modern web application architecture.
-
-| Layer | Technology |
-|---|---|
-| Frontend | React |
-| Language | TypeScript |
-| Build Tool | Vite |
-| Styling | CSS |
-| Server | TypeScript / Node-based server |
-| Research Model | Random Forest |
-| Explainability | SHAP |
-| Domain | Healthcare AI / Clinical Decision Support |
-
-> The machine-learning research methodology and the web-based demonstration application represent complementary components of the overall project.
-
----
-
-## 📂 Repository Structure
-
-```text
-XAI-Driven-Anemia-Detection-Clinical-Decision-Support-System/
-│
-├── assets/
-│   └── XAI-Anemia-Research-Poster-DIU-2026.pdf
-│
-├── src/
-│   ├── components/
-│   │   └── SHAPContributionChart.tsx
-│   ├── App.tsx
-│   ├── index.css
-│   ├── main.tsx
-│   └── types.ts
-│
-├── .env.example
-├── .gitignore
-├── index.html
-├── metadata.json
-├── package.json
-├── package-lock.json
-├── README.md
-├── server.ts
-├── tsconfig.json
-└── vite.config.ts
-```
-
----
-
-## 🚀 Running the Software Locally
-
-### 1. Clone the Repository
+**Requirements:** Node.js and npm. Clone the repository, install dependencies, and run the Node server (not just a static file server).
 
 ```bash
 git clone https://github.com/bilayet5821/XAI-Driven-Anemia-Detection-Clinical-Decision-Support-System.git
-```
-
-### 2. Enter the Project Directory
-
-```bash
 cd XAI-Driven-Anemia-Detection-Clinical-Decision-Support-System
-```
-
-### 3. Install Dependencies
-
-```bash
-npm install
-```
-
-### 4. Configure Environment Variables
-
-If required, create your local environment file based on:
-
-```text
-.env.example
-```
-
-Do not commit private credentials or API keys.
-
-### 5. Run the Application
-
-```bash
+npm ci
 npm run dev
 ```
 
-Then open the local URL displayed in the terminal.
+Open **http://localhost:3000**. The Express server starts the Vite middleware in development and serves `/api/predict` on the same origin. Keep it running during the demo.
 
----
+```bash
+# TypeScript check
+npm run lint
 
-## 📊 Research Results
-
-The experimental evaluation demonstrated strong classification performance across several machine-learning algorithms.
-
-The best-performing model was:
-
-**Random Forest — 98.98% reported accuracy**
-
-The research additionally integrates SHAP analysis to improve the interpretability of predictions and provide insight into the contribution of individual hematological parameters.
-
----
-
-## 📸 Research & Software Preview
-
-This section can include:
-
-- Clinical dashboard interface
-- Prediction results
-- SHAP contribution visualization
-- SHAP waterfall plot
-- ROC-AUC analysis
-- Research methodology diagram
-- Poster presentation
-
-Example structure:
-
-```text
-assets/
-├── dashboard.png
-├── prediction-example.png
-├── shap-analysis.png
-├── methodology.png
-└── XAI-Anemia-Research-Poster-DIU-2026.pdf
+# Production bundle (local review)
+npm run build
+npm start
 ```
 
----
+`npm run build` produces the web assets and server bundle. This documentation does **not** claim a successful fresh build, test run, or live-deployment verification in the current session.
 
-## 🌍 Potential Impact
-
-The proposed framework demonstrates the potential of combining **machine learning and explainable AI** for healthcare-oriented decision-support research.
-
-Potential future applications include:
-
-- Hospitals
-- Diagnostic laboratories
-- Primary healthcare facilities
-- Rural healthcare environments
-- Telemedicine platforms
-- AI-assisted screening systems
-
-Further clinical validation would be required before any real-world clinical deployment.
-
----
-
-## 🔭 Future Research
-
-Future work includes:
-
-- Evaluation using larger real-world multicenter datasets
-- External validation across different patient populations
-- Investigation of advanced ensemble and deep-learning models
-- Improved explainability and uncertainty estimation
-- Cloud-based decision-support deployment
-- Evaluation of clinical usability
-- Integration with broader healthcare information systems
-
----
-
-## 👥 Research Team
-
-### **Md. Bilayet Hossain**
-**First Author**  
-Department of Computer Science and Engineering  
-Daffodil International University, Bangladesh
-
-Research Interests: Artificial Intelligence, Computer Vision, Medical Image Analysis, Explainable AI & Deep Learning
-
----
-
-### **Md. Asif Khandokar**
-Department of Computer Science and Engineering  
-Daffodil International University, Bangladesh
-
----
-
-### **Sadaf M. Anis**
-Lecturer , Department of Computer Science and Engineering  
-Daffodil International University, Bangladesh
-
----
-
-## 📄 Research Poster
-
-The research methodology, experimental results, SHAP analysis, clinical decision-support interface, and research contributions are summarized in the official poster.
-
-### 🏆 1st Runner-Up
-**Research Poster Presentation — 5th National Data Science Summit 2026, DIU**
-
-📄 **[View the Full Research Poster](assets/XAI-Anemia-Research-Poster-DIU-2026.pdf)**
-
----
-
-## 📜 Citation
-
-If you use or build upon this research, please acknowledge the authors and this repository.
+## Repository map
 
 ```text
-Md. Bilayet Hossain, Md. Asif Khandokar, and Sadaf M. Anis,
-"XAI-Driven Clinical Decision Support System for Interpretable
-Anemia Classification Using Raw Hematological Parameters,"
-Daffodil International University, 2026.
+├── assets/
+│   ├── anemia-cdss-dashboard.png             # Existing real dashboard image
+│   ├── XAI-Anemia-Research-Poster-DIU-2026.pdf # Existing research poster
+│   └── portfolio/banner.svg                  # README visual banner
+├── src/
+│   ├── App.tsx                               # Interactive React application
+│   ├── components/SHAPContributionChart.tsx # Visual contribution chart
+│   └── types.ts
+├── server.ts                                 # Express demo API / emulator
+├── package.json
+├── vite.config.ts
+└── README.md
 ```
 
----
+## Research recognition
 
-## ⚖️ Responsible Use
+**1st Runner-Up — Research Poster Presentation**, 5th National Data Science Summit 2026, Daffodil International University.
 
-This repository is intended for **academic research, education, and software demonstration purposes**.
+[Read the complete research poster](assets/XAI-Anemia-Research-Poster-DIU-2026.pdf)
 
-The predictions generated by this prototype should **not** be interpreted as medical diagnoses or used independently for clinical decision-making.
+## Research team
+
+| Contributor | Role / affiliation |
+|---|---|
+| **Md. Bilayet Hossain** | First author · CSE, Daffodil International University |
+| **Md. Asif Khandokar** | CSE, Daffodil International University |
+| **Sadaf M. Anis** | Lecturer, CSE, Daffodil International University |
+
+## Limitations and next engineering steps
+
+- **Reproducibility:** release the training code, fixed dataset split, preprocessing protocol and trained model if permitted by data rights and collaborators.
+- **Inference integrity:** replace the rule-based emulator with a served, verified research-model artifact and calculate actual model-specific explanations.
+- **Validation:** add external datasets, error analysis, sensitivity/specificity, calibration and subgroup testing before any clinical investigation.
+- **Privacy:** avoid real patient records in this public demonstration; document retention and consent if a future approved study collects data.
+- **Deployment:** host the compatible backend API securely and connect the static frontend, or use a single-origin deployment with Express serving both app and API.
+- **Quality:** include automated API tests and accessible UI testing, and document actual deployment checks.
+
+## Citation and responsible use
+
+If referencing the research, use the team and project title below. This is **not** a claim of peer-reviewed publication.
+
+> Md. Bilayet Hossain, Md. Asif Khandokar, and Sadaf M. Anis. *XAI-Driven Clinical Decision Support System for Interpretable Anemia Classification Using Raw Hematological Parameters*. Daffodil International University, 2026. Research poster/project.
+
+**Educational and research prototype only.** The system is not medically validated and must not be used for diagnosis, triage, treatment, or health decisions.
 
 ---
 
 <div align="center">
 
-### ⭐ Research • Explainability • Healthcare AI • Software Engineering
+**Explainable ML Research · Responsible Healthcare AI · Full-Stack Software Prototyping**
 
-**Building interpretable AI systems that connect research with real-world software.**
+[Repository](https://github.com/bilayet5821/XAI-Driven-Anemia-Detection-Clinical-Decision-Support-System) · [Research Poster](assets/XAI-Anemia-Research-Poster-DIU-2026.pdf) · [GitHub Profile](https://github.com/bilayet5821)
 
 </div>
